@@ -1,0 +1,89 @@
+.intro {
+  padding: 92px 11.5% 0;
+}
+
+.intro__title {
+  max-width: 830px;
+  margin: 0;
+  font-size: 54px;
+  font-weight: 900;
+  line-height: 1.07;
+}
+
+/* figure com a citação (blockquote) e o autor (figcaption) */
+.intro__quote {
+  max-width: 738px;
+  margin: 40px 0 0;
+  font-size: 24px;
+  line-height: 1.42;
+}
+
+.intro__quote-text {
+  margin: 0;
+}
+
+.intro__quote-author {
+  margin-top: 10px;
+  text-align: right;
+}
+
+.intro__text {
+  max-width: 722px;
+  margin: 32px 0 0;
+  font-size: 16px;
+  line-height: 1.63;
+}
+
+/* tablet: o texto ocupa toda a largura disponível */
+@media screen and (max-width: 1024px) {
+  .intro {
+    padding: 90px 24px 0;
+  }
+
+  .intro__title {
+    font-size: 45px;
+    line-height: 1.09;
+  }
+
+  .intro__quote {
+    max-width: none;
+    margin-top: 50px;
+  }
+
+  /* no design, o autor fica colado à citação */
+  .intro__quote-author {
+    margin-top: 0;
+  }
+
+  .intro__text {
+    max-width: none;
+    margin-top: 24px;
+  }
+}
+
+/* celular */
+@media screen and (max-width: 544px) {
+  .intro {
+    padding: 64px 16px 0;
+  }
+
+  .intro__title {
+    font-size: 32px;
+  }
+
+  .intro__quote {
+    margin-top: 40px;
+  }
+
+  .intro__quote-text {
+    line-height: 1.25;
+  }
+
+  .intro__quote-author {
+    margin-top: 10px;
+  }
+
+  .intro__text {
+    margin-top: 32px;
+  }
+}

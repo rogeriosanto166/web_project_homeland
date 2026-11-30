@@ -1,0 +1,14 @@
+.page {
+  min-width: 320px;
+  margin: 0;
+  background-color: #2a2c2f;
+  color: #fff;
+  font-family: "Inter", Arial, sans-serif;
+  font-weight: 400;
+}
+
+/* centraliza o conteúdo e limita a largura ao tamanho do design (1280px) */
+.page__content {
+  max-width: 1280px;
+  margin: 0 auto;
+}
