@@ -19,4 +19,4 @@ O layout se adapta a três tamanhos de tela, conforme o design no Figma: desktop
 
 ## GitHub Pages
 
-[Ver o projeto no GitHub Pages](https://USUARIO.github.io/web_project_homeland/)
+[Ver o projeto no GitHub Pages](https://rogeriosanto166.github.io/homeland_project/)
