@@ -1,0 +1,4 @@
+/* fundo cinza em toda a largura da tela, sem bordas brancas */
+.root {
+  background-color: #2a2c2f;
+}
